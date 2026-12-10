@@ -1,0 +1,320 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 250" width="860" height="250" role="img" aria-label="Animated AI Guide Robot welcoming visitors to Habeeb Ali Alhamed's developer profile">
+  <defs>
+    <!-- Background & Card Gradients -->
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14" />
+      <stop offset="55%" stop-color="#0D1526" />
+      <stop offset="100%" stop-color="#0A101E" />
+    </linearGradient>
+
+    <linearGradient id="cardBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.55" />
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#DC2626" stop-opacity="0.45" />
+    </linearGradient>
+
+    <radialGradient id="ambientGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#DC2626" stop-opacity="0.22" />
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#070B14" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- 3D Metallic Armor Gradients (Crimson & Gold) -->
+    <linearGradient id="crimson3d" x1="15%" y1="5%" x2="85%" y2="95%">
+      <stop offset="0%" stop-color="#F87171" />
+      <stop offset="22%" stop-color="#DC2626" />
+      <stop offset="68%" stop-color="#991B1B" />
+      <stop offset="100%" stop-color="#450A0A" />
+    </linearGradient>
+
+    <linearGradient id="crimsonDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#B91C1C" />
+      <stop offset="100%" stop-color="#3B0707" />
+    </linearGradient>
+
+    <linearGradient id="gold3d" x1="10%" y1="0%" x2="90%" y2="100%">
+      <stop offset="0%" stop-color="#FEF08A" />
+      <stop offset="30%" stop-color="#FBBF24" />
+      <stop offset="70%" stop-color="#D97706" />
+      <stop offset="100%" stop-color="#78350F" />
+    </linearGradient>
+
+    <linearGradient id="titanium3d" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#475569" />
+      <stop offset="50%" stop-color="#1E293B" />
+      <stop offset="100%" stop-color="#090D16" />
+    </linearGradient>
+
+    <linearGradient id="visorGlass" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#020617" />
+      <stop offset="60%" stop-color="#0B1324" />
+      <stop offset="100%" stop-color="#172554" />
+    </linearGradient>
+
+    <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="35%" stop-color="#7DD3FC" />
+      <stop offset="70%" stop-color="#0284C7" />
+      <stop offset="100%" stop-color="#0284C7" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="thrusterFlame" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#E0F2FE" stop-opacity="0.95" />
+      <stop offset="45%" stop-color="#38BDF8" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#0284C7" stop-opacity="0" />
+    </linearGradient>
+
+    <!-- Speech Bubble Gradients -->
+    <linearGradient id="bubbleBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#09101F" stop-opacity="0.98" />
+    </linearGradient>
+
+    <linearGradient id="bubbleBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FBBF24" stop-opacity="0.75" />
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0.35" />
+    </linearGradient>
+
+    <linearGradient id="dividerFade" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FBBF24" stop-opacity="0.5" />
+      <stop offset="45%" stop-color="#38BDF8" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </linearGradient>
+
+    <!-- Glow Filters -->
+    <filter id="cyanGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3.2" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#000000" flood-opacity="0.55" />
+    </filter>
+
+    <!-- Subtle Tech Grid Pattern -->
+    <pattern id="techDots" x="0" y="0" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.85" fill="#38BDF8" opacity="0.14" />
+    </pattern>
+  </defs>
+
+  <!-- Outer Dark Glassmorphic Container -->
+  <rect x="6" y="6" width="848" height="238" rx="18" fill="url(#cardBg)" stroke="url(#cardBorder)" stroke-width="1.5" />
+  <rect x="8" y="8" width="844" height="234" rx="16" fill="url(#techDots)" />
+
+  <!-- Ambient Backdrop Glow Behind AI Guide -->
+  <circle cx="158" cy="128" r="105" fill="url(#ambientGlow)" />
+
+  <!-- Subtle Corner HUD Brackets -->
+  <path d="M 22 36 L 22 22 L 36 22" fill="none" stroke="#FBBF24" stroke-width="1.5" opacity="0.5" />
+  <path d="M 824 22 L 838 22 L 838 36" fill="none" stroke="#38BDF8" stroke-width="1.5" opacity="0.5" />
+  <path d="M 22 214 L 22 228 L 36 228" fill="none" stroke="#38BDF8" stroke-width="1.5" opacity="0.5" />
+  <path d="M 824 228 L 838 228 L 838 214" fill="none" stroke="#FBBF24" stroke-width="1.5" opacity="0.5" />
+
+  <!-- Hover Projection Shadow on Floor (Synced with Hover Bob) -->
+  <ellipse cx="158" cy="222" rx="44" ry="6.5" fill="#0284C7" opacity="0.28">
+    <animate attributeName="rx" values="44;36;44" dur="3.2s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1; 0.45 0 0.55 1" />
+    <animate attributeName="opacity" values="0.32;0.18;0.32" dur="3.2s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1; 0.45 0 0.55 1" />
+  </ellipse>
+  <ellipse cx="158" cy="222" rx="22" ry="3.2" fill="#38BDF8" opacity="0.38">
+    <animate attributeName="rx" values="22;16;22" dur="3.2s" repeatCount="indefinite" />
+  </ellipse>
+
+  <!-- Holographic Orbital Ring Behind Character -->
+  <g transform="translate(158 130) rotate(-14)">
+    <ellipse cx="0" cy="0" rx="82" ry="26" fill="none" stroke="#FBBF24" stroke-width="1" stroke-dasharray="10 8 3 8" opacity="0.32">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="24s" repeatCount="indefinite" />
+    </ellipse>
+    <ellipse cx="0" cy="0" rx="70" ry="20" fill="none" stroke="#38BDF8" stroke-width="0.9" stroke-dasharray="18 12" opacity="0.28">
+      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="18s" repeatCount="indefinite" />
+    </ellipse>
+  </g>
+
+  <!-- Floating Particle Sparks -->
+  <circle cx="72" cy="78" r="2" fill="#FBBF24" opacity="0.7">
+    <animate attributeName="cy" values="78;66;78" dur="2.8s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0.2;0.85;0.2" dur="2.8s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="242" cy="176" r="1.8" fill="#38BDF8" opacity="0.7">
+    <animate attributeName="cy" values="176;164;176" dur="3.1s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0.2;0.8;0.2" dur="3.1s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="88" cy="184" r="1.5" fill="#38BDF8" opacity="0.6">
+    <animate attributeName="cy" values="184;174;184" dur="2.5s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- MAIN ROBOT CHARACTER GROUP (Smooth Hover Animation) -->
+  <g filter="url(#softShadow)">
+    <animateTransform attributeName="transform" type="translate" values="0 3; 0 -6; 0 3" dur="3.2s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1; 0.45 0 0.55 1" />
+
+    <!-- Repulsor Plasma Thruster Exhaust -->
+    <ellipse cx="158" cy="204" rx="14" ry="15" fill="url(#thrusterFlame)">
+      <animate attributeName="ry" values="14;19;14" dur="0.45s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.75;1;0.75" dur="0.45s" repeatCount="indefinite" />
+    </ellipse>
+
+    <!-- Lower Hover Stabilizer Pod -->
+    <path d="M 134 176 L 182 176 L 174 195 Q 158 201 142 195 Z" fill="url(#titanium3d)" stroke="#334155" stroke-width="1" />
+    <path d="M 139 182 Q 158 187 177 182" fill="none" stroke="url(#gold3d)" stroke-width="2.5" stroke-linecap="round" />
+    <ellipse cx="158" cy="196" rx="14" ry="3.5" fill="#38BDF8" filter="url(#cyanGlow)" opacity="0.85" />
+
+    <!-- Waving Left Arm (Viewer's Left) -->
+    <g>
+      <animateTransform attributeName="transform" type="rotate" values="-6 116 132; 14 116 132; -6 116 132" dur="1.6s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1; 0.45 0 0.55 1" />
+      <!-- Shoulder Ball Joint -->
+      <circle cx="116" cy="132" r="9" fill="url(#gold3d)" stroke="#78350F" stroke-width="1" />
+      <!-- Upper Arm & Forearm Raised in Friendly Wave -->
+      <path d="M 111 130 Q 94 124 88 102" fill="none" stroke="url(#crimson3d)" stroke-width="13" stroke-linecap="round" />
+      <path d="M 108 128 Q 95 122 90 105" fill="none" stroke="#FCA5A5" stroke-width="2" stroke-linecap="round" opacity="0.45" />
+      <!-- Gold Wrist Cuff -->
+      <ellipse cx="88" cy="100" rx="7.5" ry="4" transform="rotate(-18 88 100)" fill="url(#gold3d)" />
+      <!-- Friendly Rounded Hand + Palm Emitter -->
+      <circle cx="85" cy="91" r="8.5" fill="url(#crimson3d)" stroke="url(#gold3d)" stroke-width="1.2" />
+      <circle cx="85" cy="91" r="3.4" fill="#E0F2FE" filter="url(#cyanGlow)" />
+    </g>
+
+    <!-- Right Arm (Viewer's Right, Subtle Gesturing Toward Bubble/Projects) -->
+    <g>
+      <animateTransform attributeName="transform" type="rotate" values="3 200 132; -4 200 132; 3 200 132" dur="3.2s" repeatCount="indefinite" />
+      <circle cx="200" cy="132" r="9" fill="url(#gold3d)" stroke="#78350F" stroke-width="1" />
+      <path d="M 204 134 Q 218 148 216 168" fill="none" stroke="url(#crimson3d)" stroke-width="13" stroke-linecap="round" />
+      <path d="M 206 136 Q 216 148 215 164" fill="none" stroke="#FCA5A5" stroke-width="2" stroke-linecap="round" opacity="0.35" />
+      <ellipse cx="216" cy="168" rx="7" ry="3.8" fill="url(#gold3d)" />
+      <circle cx="216" cy="176" r="8" fill="url(#crimson3d)" stroke="url(#gold3d)" stroke-width="1.2" />
+      <circle cx="216" cy="176" r="3" fill="#38BDF8" filter="url(#cyanGlow)" opacity="0.9" />
+    </g>
+
+    <!-- Torso Chassis -->
+    <path d="M 118 126 Q 158 114 198 126 L 188 175 Q 158 183 128 175 Z" fill="url(#crimson3d)" stroke="#7F1D1D" stroke-width="1.2" />
+    <!-- 3D Specular Highlight on Torso -->
+    <path d="M 125 129 Q 142 122 154 123 L 146 169 Q 134 168 131 165 Z" fill="#FFFFFF" opacity="0.10" />
+
+    <!-- Gold Shoulder Pauldron Accents & Chest V-Trim -->
+    <path d="M 116 125 Q 126 116 140 120 L 132 135 Q 120 135 116 125 Z" fill="url(#gold3d)" />
+    <path d="M 200 125 Q 190 116 176 120 L 184 135 Q 196 135 200 125 Z" fill="url(#gold3d)" />
+    <path d="M 134 136 L 158 164 L 182 136" fill="none" stroke="url(#gold3d)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+
+    <!-- Arc-Inspired Chest Fusion Core -->
+    <circle cx="158" cy="147" r="14.5" fill="#090D16" stroke="url(#gold3d)" stroke-width="2" />
+    <circle cx="158" cy="147" r="10.5" fill="none" stroke="#38BDF8" stroke-width="1.6" stroke-dasharray="5 3" opacity="0.85">
+      <animateTransform attributeName="transform" type="rotate" from="0 158 147" to="360 158 147" dur="8s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="158" cy="147" r="9.5" fill="url(#coreGlow)" filter="url(#cyanGlow)">
+      <animate attributeName="r" values="8.5;10.8;8.5" dur="2.2s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.85;1;0.85" dur="2.2s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="158" cy="147" r="4.2" fill="#F0F9FF" />
+
+    <!-- Titanium Neck Collar -->
+    <rect x="143" y="109" width="30" height="12" rx="5" fill="url(#titanium3d)" stroke="#334155" stroke-width="1" />
+    <rect x="146" y="113" width="24" height="3" rx="1.5" fill="url(#gold3d)" />
+
+    <!-- Head Outer Dome (Original Futuristic Rounded Mech-Companion) -->
+    <!-- Side Audio/Sensor Ear Pods -->
+    <rect x="108" y="68" width="11" height="26" rx="5.5" fill="url(#gold3d)" stroke="#78350F" stroke-width="1" />
+    <circle cx="111.5" cy="81" r="2.2" fill="#38BDF8" filter="url(#cyanGlow)">
+      <animate attributeName="opacity" values="0.5;1;0.5" dur="1.8s" repeatCount="indefinite" />
+    </circle>
+    <rect x="197" y="68" width="11" height="26" rx="5.5" fill="url(#gold3d)" stroke="#78350F" stroke-width="1" />
+    <circle cx="204.5" cy="81" r="2.2" fill="#38BDF8" filter="url(#cyanGlow)">
+      <animate attributeName="opacity" values="0.5;1;0.5" dur="1.8s" repeatCount="indefinite" />
+    </circle>
+
+    <!-- Top Mini Tech Antenna Fin -->
+    <path d="M 154 44 L 158 34 L 162 44 Z" fill="url(#gold3d)" />
+    <circle cx="158" cy="33" r="2.6" fill="#38BDF8" filter="url(#cyanGlow)">
+      <animate attributeName="opacity" values="0.4;1;0.4" dur="1.5s" repeatCount="indefinite" />
+    </circle>
+
+    <!-- Crimson Helmet Shell -->
+    <rect x="115" y="42" width="86" height="72" rx="32" fill="url(#crimson3d)" stroke="#7F1D1D" stroke-width="1.3" />
+    <!-- Subtle 3D Panel Seams & Rim Light -->
+    <path d="M 136 44 Q 140 53 142 58" fill="none" stroke="#450A0A" stroke-width="1.2" opacity="0.65" />
+    <path d="M 180 44 Q 176 53 174 58" fill="none" stroke="#450A0A" stroke-width="1.2" opacity="0.65" />
+    <path d="M 197 64 Q 202 82 194 102" fill="none" stroke="#38BDF8" stroke-width="1.2" stroke-linecap="round" opacity="0.28" />
+    <!-- Glossy 3D Dome Highlight -->
+    <path d="M 127 56 Q 158 43 189 56 Q 175 49 158 49 Q 140 49 127 56 Z" fill="#FFFFFF" opacity="0.28" />
+
+    <!-- Sculpted Gold Faceplate Surround -->
+    <path d="M 124 62 Q 158 53 192 62 Q 197 86 186 105 Q 158 114 130 105 Q 119 86 124 62 Z" fill="url(#gold3d)" stroke="#92400E" stroke-width="1" />
+
+    <!-- Dark Glossy AI Visor Display -->
+    <rect x="128" y="64" width="60" height="39" rx="16" fill="url(#visorGlass)" stroke="#1E293B" stroke-width="1.2" />
+    <!-- Subtle Visor Diagonal Glass Sheen -->
+    <path d="M 134 68 L 154 68 L 138 98 L 131 98 Q 129 82 134 68 Z" fill="#FFFFFF" opacity="0.08" />
+
+    <!-- Friendly Glowing Eyes (Animated Blink!) -->
+    <g filter="url(#cyanGlow)">
+      <!-- Left Eye -->
+      <rect x="139" y="74" width="12" height="14" rx="6" fill="#38BDF8">
+        <animate attributeName="height" values="14;14;14;2;14;14" keyTimes="0;0.44;0.47;0.50;0.53;1" dur="4.4s" repeatCount="indefinite" />
+        <animate attributeName="y" values="74;74;74;80;74;74" keyTimes="0;0.44;0.47;0.50;0.53;1" dur="4.4s" repeatCount="indefinite" />
+      </rect>
+      <rect x="141.5" y="76" width="7" height="9" rx="3.5" fill="#E0F2FE">
+        <animate attributeName="height" values="9;9;9;1;9;9" keyTimes="0;0.44;0.47;0.50;0.53;1" dur="4.4s" repeatCount="indefinite" />
+        <animate attributeName="y" values="76;76;76;80.5;76;76" keyTimes="0;0.44;0.47;0.50;0.53;1" dur="4.4s" repeatCount="indefinite" />
+      </rect>
+
+      <!-- Right Eye -->
+      <rect x="165" y="74" width="12" height="14" rx="6" fill="#38BDF8">
+        <animate attributeName="height" values="14;14;14;2;14;14" keyTimes="0;0.44;0.47;0.50;0.53;1" dur="4.4s" repeatCount="indefinite" />
+        <animate attributeName="y" values="74;74;74;80;74;74" keyTimes="0;0.44;0.47;0.50;0.53;1" dur="4.4s" repeatCount="indefinite" />
+      </rect>
+      <rect x="167.5" y="76" width="7" height="9" rx="3.5" fill="#E0F2FE">
+        <animate attributeName="height" values="9;9;9;1;9;9" keyTimes="0;0.44;0.47;0.50;0.53;1" dur="4.4s" repeatCount="indefinite" />
+        <animate attributeName="y" values="76;76;76;80.5;76;76" keyTimes="0;0.44;0.47;0.50;0.53;1" dur="4.4s" repeatCount="indefinite" />
+      </rect>
+    </g>
+
+    <!-- Friendly Glowing Micro-Smile / Voice Indicator -->
+    <path d="M 150 93 Q 158 98 166 93" fill="none" stroke="#7DD3FC" stroke-width="2" stroke-linecap="round" opacity="0.9">
+      <animate attributeName="opacity" values="0.65;1;0.65" dur="1.8s" repeatCount="indefinite" />
+    </path>
+  </g>
+
+  <!-- SPEECH BUBBLE WITH POINTER TAIL -->
+  <g filter="url(#softShadow)">
+    <path d="M 294 34 L 814 34 Q 830 34 830 50 L 830 198 Q 830 214 814 214 L 294 214 Q 278 214 278 198 L 278 118 L 254 103 L 278 92 L 278 50 Q 278 34 294 34 Z" fill="url(#bubbleBg)" stroke="url(#bubbleBorder)" stroke-width="1.5" />
+  </g>
+
+  <!-- Speech Bubble Top Status Header -->
+  <circle cx="305" cy="57" r="4" fill="#38BDF8" filter="url(#cyanGlow)">
+    <animate attributeName="opacity" values="0.45;1;0.45" dur="1.6s" repeatCount="indefinite" />
+  </circle>
+  <text x="317" y="61" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="0.8" fill="#FBBF24">
+    AI GUIDE // HABEEB_OS <tspan fill="#38BDF8" font-weight="600" letter-spacing="0.5">· ONLINE</tspan>
+  </text>
+  <text x="808" y="61" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#64748B">
+    MK-H1 ASSISTANT
+  </text>
+
+  <!-- Subtle Header Divider -->
+  <rect x="300" y="72" width="508" height="1.2" fill="url(#dividerFade)" />
+
+  <!-- Welcome Message Copy -->
+  <text x="301" y="104" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18.5" font-weight="700" fill="#F8FAFC">
+    Yo, welcome to my dev space! 👋
+  </text>
+
+  <text x="301" y="133" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#CBD5E1">
+    Curious about what I'm building?
+  </text>
+
+  <text x="301" y="159" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#CBD5E1">
+    Keep scrolling — <tspan fill="#38BDF8" font-weight="600">the good stuff is down there.</tspan> 🚀
+  </text>
+
+  <!-- Bottom Exploration Cue -->
+  <g transform="translate(301, 192)">
+    <text x="0" y="0" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" fill="#FBBF24">
+      ▼
+      <animate attributeName="opacity" values="0.35;1;0.35" dur="1.5s" repeatCount="indefinite" />
+    </text>
+    <text x="18" y="0" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" fill="#94A3B8">
+      Scroll down to explore <tspan fill="#E2E8F0">Identity</tspan> · <tspan fill="#E2E8F0">Tech Stack</tspan> · <tspan fill="#E2E8F0">Projects</tspan> · <tspan fill="#E2E8F0">Stats</tspan>
+    </text>
+  </g>
+</svg>
